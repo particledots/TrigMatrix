@@ -1,0 +1,21 @@
+0 mode v1 | Mode | range 0.0000..1.0000 step 1.0000 | default 0.0000 | choices Drums;Euclidean
+1 mapX v1 | Map X | range 0.0000..255.0000 step 1.0000 | default 128.0000
+2 mapY v1 | Map Y | range 0.0000..255.0000 step 1.0000 | default 128.0000
+3 randomness v1 | Randomness | range 0.0000..255.0000 step 1.0000 | default 0.0000
+4 densityBass v1 | Bass Drum Density | range 0.0000..255.0000 step 1.0000 | default 128.0000
+5 densitySnare v1 | Snare Density | range 0.0000..255.0000 step 1.0000 | default 128.0000
+6 densityHat v1 | Hi-Hat Density | range 0.0000..255.0000 step 1.0000 | default 128.0000
+7 lengthBass v1 | Bass Drum Length | range 1.0000..32.0000 step 1.0000 | default 16.0000
+8 lengthSnare v1 | Snare Length | range 1.0000..32.0000 step 1.0000 | default 11.0000
+9 lengthHat v1 | Hi-Hat Length | range 1.0000..32.0000 step 1.0000 | default 7.0000
+10 swing v1 | Swing | range 0.0000..100.0000 step 1.0000 | default 0.0000
+11 resolution v1 | Resolution | range 0.0000..2.0000 step 1.0000 | default 2.0000 | choices 4;8;24
+12 seed v1 | Seed | range 1.0000..9999.0000 step 1.0000 | default 1.0000
+13 cycle v1 | Cycle | range 0.0000..1.0000 step 1.0000 | default 0.0000 | choices Evolve;Repeat
+14 noteBass v1 | Bass Drum Note | range 0.0000..127.0000 step 1.0000 | default 36.0000
+15 noteSnare v1 | Snare Note | range 0.0000..127.0000 step 1.0000 | default 38.0000
+16 noteHat v1 | Hi-Hat Note | range 0.0000..127.0000 step 1.0000 | default 42.0000
+17 velocity v1 | Normal Velocity | range 1.0000..127.0000 step 1.0000 | default 90.0000
+18 accentVelocity v1 | Accent Velocity | range 1.0000..127.0000 step 1.0000 | default 120.0000
+19 accents v1 | Accents | range 0.0000..1.0000 step 1.0000 | default 0.0000 | choices Each Part;Common
+20 channel v1 | MIDI Channel | range 1.0000..16.0000 step 1.0000 | default 9.0000

@@ -1,0 +1,9 @@
+build/
+build-*/
+cmake-build-*/
+dist/
+*.log
+.DS_Store
+__pycache__/
+.vscode/
+.idea/

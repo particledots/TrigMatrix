@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TrigMatrix zoom="3" pluginVersion="0.1.0">
+  <PARAM id="accentVelocity" value="3.0"/>
+  <PARAM id="accents" value="1.0"/>
+  <PARAM id="channel" value="16.0"/>
+  <PARAM id="cycle" value="1.0"/>
+  <PARAM id="densityBass" value="31.0"/>
+  <PARAM id="densityHat" value="45.0"/>
+  <PARAM id="densitySnare" value="38.0"/>
+  <PARAM id="lengthBass" value="21.0"/>
+  <PARAM id="lengthHat" value="3.0"/>
+  <PARAM id="lengthSnare" value="28.0"/>
+  <PARAM id="mapX" value="10.0"/>
+  <PARAM id="mapY" value="17.0"/>
+  <PARAM id="mode" value="1.0"/>
+  <PARAM id="noteBass" value="101.0"/>
+  <PARAM id="noteHat" value="115.0"/>
+  <PARAM id="noteSnare" value="108.0"/>
+  <PARAM id="randomness" value="24.0"/>
+  <PARAM id="resolution" value="0.0"/>
+  <PARAM id="seed" value="88.0"/>
+  <PARAM id="swing" value="73.0"/>
+  <PARAM id="velocity" value="123.0"/>
+</TrigMatrix>
