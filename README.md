@@ -8,7 +8,12 @@ It is a port of the open-source firmware of **Mutable Instruments Grids**, a top
 rewritten as portable C++, it follows a song position instead of counting clock pulses, and it is controlled by plugin
 parameters. TrigMatrix is **not affiliated with Mutable Instruments** and does not use their names or artwork.
 
-Status: **version 0.1.0, built and checked by GitHub Actions; not yet tested in Logic.**
+Status: **version 0.1.0, finished. Tested in Logic Pro and working.**
+
+Tested by Bryn (reported 2026-12-11) on both test Macs, an M4 Mac mini (macOS Tahoe, Logic Pro 11.2.2) and an Intel Mac
+(macOS 12.7.8, Logic Pro 10.7.8): installing, the default beat, Map X / Y, density and swing while playing, Euclidean
+mode and back, Randomness with Cycle Repeat and Evolve, stop, restarts and playhead jumps, and saving and reopening the
+project with its zoom size. Everything behaved as described, with no issues.
 
 ## Install
 
